@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "236619242036",
+    "project_id": "iprotect-1ad53",
+    "storage_bucket": "iprotect-1ad53.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236619242036:android:1707455d5a97522c470861",
+        "android_client_info": {
+          "package_name": "com.example.iprotect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "236619242036-ur96g2mlg4aru3eano8gkkqui3j4jvi2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.iprotect",
+            "certificate_hash": "10dc04dd88a62f2c8d3159349f25a991e7b0bdd1"
+          }
+        },
+        {
+          "client_id": "236619242036-0j82f91ksiiunhg0768lvbo61oi8u43i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjf-9O_4nD4kgIzQsnTYhBETUcSqFEql8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "236619242036-0j82f91ksiiunhg0768lvbo61oi8u43i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "236619242036-j6a9na1npjbjbf3ga9r10a6j3q2gl7e8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.iprotect"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236619242036:android:bb3a5b59345262e4470861",
+        "android_client_info": {
+          "package_name": "com.example.parental_control"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "236619242036-jgjle1tngg7gdue5ks5vefk5o12icrvg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.parental_control",
+            "certificate_hash": "10dc04dd88a62f2c8d3159349f25a991e7b0bdd1"
+          }
+        },
+        {
+          "client_id": "236619242036-0j82f91ksiiunhg0768lvbo61oi8u43i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjf-9O_4nD4kgIzQsnTYhBETUcSqFEql8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "236619242036-0j82f91ksiiunhg0768lvbo61oi8u43i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "236619242036-j6a9na1npjbjbf3ga9r10a6j3q2gl7e8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.iprotect"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
